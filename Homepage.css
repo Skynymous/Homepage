@@ -1,0 +1,125 @@
+.bangers-regular {
+  font-family: "Bangers", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+    font-family: 'HappyMonkey';
+    src: url(happy-monkey/HappyMonkey-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'vtks-acidoze';
+    src: url(vtks-acidoze/Vtks\ Acidoze.ttf);
+}
+
+@font-face {
+    font-family: 'SportsTechnologyDemoRegular';
+    src: url(SportsTechnologyDemoRegular.ttf);
+}
+
+body {
+    margin: 0;
+    text-align: center;
+    background-color: whitesmoke;
+}
+
+.header {
+    height: 500px;
+    background-image: url("daniel-olah-ZSUKIcJs_Fk-unsplash.jpg");
+    background-size: cover;
+    background-position: 50% 50%;
+}
+
+.title {
+    padding-top: 50px;
+    margin-top: 0;
+    margin-bottom: 50px;
+    color: white;
+    font-family: 'vtks-acidoze', sans-serif;
+    font-size: 100px;
+    text-shadow: 5px 5px 100px black;
+}
+
+.subtitle {
+    color: white;
+    font-family: 'HappyMonkey', sans-serif;
+    font-size: 60px;
+    margin: 0 auto;
+    width: 1500px;
+    text-shadow: 10px 10px 100px black;
+}
+
+img {
+    width: 300px;
+    border-radius: 50%;
+    height: 300px;
+}
+
+.cultural-diversity {
+    display: flex;
+    margin-top: 100px;
+}
+
+.content {
+    margin: 100px 10px 100px 10px;
+}
+
+.section-title {
+    font-family: 'Bangers', system-ui;
+    font-size: 100px;
+}
+
+.diversity-title {
+    font-family: 'Syne Mono', monospace;
+    font-size: 40px;
+    margin-top: 30px;
+}
+
+.diversity-description {
+    font-family: 'HappyMonkey', sans-serif;
+    font-size: 30px;
+    margin: 0 auto;
+    width: 500px;
+}
+
+.diversity-item {
+    width: 800px;
+    margin: 0 10px 0 10px;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card {
+    font-family: 'HappyMonkey', sans-serif;
+    display: flex;
+    box-shadow: 0px 0px 100px rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+    padding: 30px 50px 30px 30px;
+    margin: 150px auto 50px auto;
+    width: 1000px;
+    height: 800px;
+    font-size:30px;>
+    background: linear-gradient(135deg, orange, white, #55a630);
+}
+
+#guide-image {
+    width: 300px;
+    height: 300px;
+    margin: 200px 50px 50px 0px;
+    border: 3px solid #55a630;
+}
+
+#guide-name {
+    font-family: 'SportsTechnologyDemoRegular', sans-serif;
+    font-size: 50px;
+}
+
+.guide-title {
+    font-family: 'Bangers', system-ui;
+    font-size: 80px;
+    margin-bottom: 0px;
+}
